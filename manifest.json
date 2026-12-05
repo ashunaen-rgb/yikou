@@ -1,0 +1,15 @@
+{
+  "name": "一口手记 · 饮食与体重日记",
+  "short_name": "一口手记",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F0",
+  "theme_color": "#F8F7F0",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
